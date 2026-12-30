@@ -6,8 +6,7 @@ The multimorbidity-weighted index (MWI) developed by Melissa Wei is a measure of
 
 # Relevant publications 
 Original MWI development and internal validation: Wei MY, Kawachi I, Okereke OI, Mukamal KJ. Diverse cumulative impact of chronic diseases on physical health-
-related quality of life: implications for a measure of multimorbidity. Am J Epidemiol. 2016;184(5):357-365. PMID:
-27530335.
+related quality of life: implications for a measure of multimorbidity. Am J Epidemiol. 2016;184(5):357-365. PMID: 27530335.
 
 MWI external validation: Wei MY, Kabeto M, Langa KM, Mukamal KJ. Multimorbidity and physical and cognitive function: performance of a
 new multimorbidity-weighted index. J Gerontol A Biol Sci Med Sci. 2018;73(2): 225-232. PMID: 28605457.
